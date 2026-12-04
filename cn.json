@@ -63,6 +63,10 @@
 "elevation": {
 "label": "高度"
 },
+"hidden": {
+"hint": "暂时停用此光源。",
+"label": "隐藏"
+},
 "name": {
 "hint": "一个可选的名称，用于帮助识别此光源。",
 "label": "名称"
@@ -195,6 +199,9 @@
 "Detach": "分离窗口",
 "Expand": "展开",
 "ImportDocument": "导入"
+},
+"DIALOG": {
+"InputQueryWarning": "你在此处输入的内容将与用户“<strong>{user}</strong>”共享。请谨慎填写敏感信息。"
 },
 "IMAGE_POPOUT": {
 "AltText": "一张特色图片：主题未知。"
@@ -494,48 +501,70 @@
 "CALENDAR": {
 "GREGORIAN": {
 "April": "四月",
-"AprilAbbr": "April",
+"AprilAbbr": "4月",
 "August": "八月",
-"AugustAbbr": "Aug",
+"AugustAbbr": "8月",
 "December": "十二月",
-"DecemberAbbr": "Dec",
+"DecemberAbbr": "12月",
 "Fall": "秋季",
 "February": "二月",
-"FebruaryAbbr": "Feb",
+"FebruaryAbbr": "2月",
 "Friday": "周五",
-"FridayAbbr": "Fri",
+"FridayAbbr": "周五",
 "January": "一月",
-"JanuaryAbbr": "Jan",
+"JanuaryAbbr": "1月",
 "July": "七月",
-"JulyAbbr": "Jul",
+"JulyAbbr": "7月",
 "June": "六月",
-"JuneAbbr": "Jun",
+"JuneAbbr": "6月",
 "March": "三月",
-"MarchAbbr": "Mar",
+"MarchAbbr": "3月",
 "May": "五月",
-"MayAbbr": "May",
+"MayAbbr": "5月",
 "Monday": "周一",
-"MondayAbbr": "Mon",
+"MondayAbbr": "周一",
 "November": "十一月",
-"NovemberAbbr": "Nov",
+"NovemberAbbr": "11月",
 "October": "十月",
-"OctoberAbbr": "Oct",
+"OctoberAbbr": "10月",
 "Saturday": "周六",
-"SaturdayAbbr": "Sat",
+"SaturdayAbbr": "周六",
 "September": "九月",
-"SeptemberAbbr": "Sep",
+"SeptemberAbbr": "9月",
 "Spring": "春季",
 "Summer": "夏季",
 "Sunday": "周日",
-"SundayAbbr": "Sun",
+"SundayAbbr": "周日",
 "Thursday": "周四",
-"ThursdayAbbr": "Thu",
+"ThursdayAbbr": "周四",
 "Tuesday": "周二",
-"TuesdayAbbr": "Tues",
+"TuesdayAbbr": "周二",
 "Wednesday": "周三",
-"WednesdayAbbr": "Wed",
+"WednesdayAbbr": "周三",
 "Winter": "冬季"
 }
+},
+"CANVASCONTROLS": {
+"Description": "这段导览会介绍画布上的各类操作工具。",
+"DrawingsContent": "绘图图层提供在场景上自由标记的工具。你可以绘制各种形状和线条，并自定义颜色、填充、线条样式和其他效果。",
+"DrawingsTitle": "绘图工具",
+"FurtherReadingContent": "如需深入了解这些功能，请参阅<a href='https://foundryvtt.com/kb/' target='_blank'>知识库</a>中的“游戏画布”一节。",
+"FurtherReadingTitle": "延伸阅读",
+"LightingContent": "光照系统可以为场景添加各种光源，从普通火把，到带动画效果的能量穹顶或翻涌的雾团。\n点击并拖拽即可放置光源。需要进一步了解高级选项时，可以查阅相关的<a href='https://foundryvtt.com/article/lighting/' target='_blank'>知识库文章</a>。",
+"LightingTitle": "光照工具",
+"NotesContent": "主持人可以把日志条目或页面固定在场景上，用地图笔记标记特定地点，并链接到房间描述、宝箱内容或地标详情等文字。",
+"NotesTitle": "地图笔记",
+"OverviewContent": "场景激活后，这组工具可用来切换和编辑场景的各个图层。主持人可使用的工具比玩家更多。",
+"OverviewTitle": "画布工具",
+"SoundsContent": "环境音效图层可用于放置音源，角色进入其作用范围时便会听到声音。\n你可以借此在指定地点添加篝火的噼啪声、瀑布附近的急流声，或酒馆里隐约的交谈声。",
+"SoundsTitle": "环境音效工具",
+"TileContent": "图块是叠加在场景背景上的图像，可在环境中添加独立物件或道具。你可以用它们摆放陷阱、财宝、树木、障碍等。\n图块也可设为顶层图块，显示在指示物上方，用来表现屋顶、树冠或桥面。",
+"TileTitle": "图块工具",
+"Title": "画布工具",
+"TokensContent": "这是指示物图层。你可以在场景中操作指示物、将其设为目标，或测量两点之间的距离。",
+"TokensTitle": "指示物工具",
+"WallsContent": "光照和视野系统依靠墙壁定义场景中的边界。墙壁可以阻挡移动、视野、光线或声音，也可设置为可开关的门，或对玩家隐藏的暗门。\n墙壁还有许多可选设置，建议阅读相关的<a href='https://foundryvtt.com/article/walls/' target='_blank'>知识库文章</a>。",
+"WallsTitle": "墙壁工具"
 },
 "CARD": {
 "ACTIONS": {
@@ -922,7 +951,7 @@
 "ART": {
 "CONFIG": {
 "Hint": "使用箭头调整美术资源的优先级。当一个角色有多个美术资源时，将使用优先级最高的艺术资源。",
-"Items": "",
+"Items": "物品",
 "Portraits": "立绘",
 "PriorityDecrease": "降低优先级",
 "PriorityIncrease": "提高优先级",
@@ -939,6 +968,7 @@
 "CopyId": "复制合集包 ID",
 "Create": "创建合集",
 "CreateHint": "在当前世界中新建一个合集。",
+"CreatePermissionDenied": "你没有创建合集的权限。",
 "Delete": {
 "Option": "删除",
 "Title": "删除合集：{compendium}",
@@ -1017,7 +1047,7 @@
 "ClearAll": "清除所有对象",
 "ClearAllHint": "是否清除该场景内所有 {type} 对象？",
 "ClearAllOwned": "清除所有拥有的对象",
-"ClearAllOwnedHint": "是否永久删除你所拥有的全部已查看的 type} 对象？",
+"ClearAllOwnedHint": "要永久删除当前视图中所有由你拥有的 {type} 对象吗？",
 "Click": "单击",
 "ClickDrag": "单击 + 拖",
 "ClickOrClickDrag": "<span class=\"reference\">单击</span>或<span class=\"reference\">单击 + 拖拽</span>",
@@ -1065,7 +1095,7 @@
 "DrawingFree": "自由绘制",
 "DrawingHeader": "绘图工具控件",
 "DrawingPoly": "绘制多边形",
-"DrawingPolyP": "<span class=\"reference\">点击 + 拖拽</span> 来开始，然后 <span class=\"reference\">点击</span> 来添加点。<span class=\"reference\">双击</span> 以完成。",
+"DrawingPolyP": "<span class=\"reference\">点击并拖拽</span>以开始，<span class=\"reference\">点击</span>可添加顶点，<span class=\"reference\">右键点击</span>可移除最后一个顶点，<span class=\"reference\">双击</span>即可完成。",
 "DrawingRect": "绘制矩形",
 "DrawingRole": "切换信息绘制",
 "DrawingSelect": "选择绘图",
@@ -1157,6 +1187,8 @@
 "RegionCone": "绘制锥形",
 "RegionEllipse": "绘制椭圆",
 "RegionEmanation": "绘制光环",
+"RegionGrid": "绘制网格格子",
+"RegionGridP": "<span class=\"reference\">点击</span>可添加格子，<span class=\"reference\">右键点击</span>可移除最后一格，<span class=\"reference\">双击</span>即可完成。",
 "RegionHole": "创建空洞",
 "RegionHoleP": "激活时，使用任何形状工具在区域上绘制的任何形状都会创建一个空洞，区域行为将不再适用。",
 "RegionLine": "绘制线形",
@@ -1238,6 +1270,26 @@
 "WallTerrainBlocks": "第二堵墙之外的视觉、移动和听觉",
 "WallWindow": "窗户墙壁",
 "WallWindowBlocks": "超过一定距离的视觉、移动和听觉"
+},
+"CREATINGAWORLD": {
+"CreateContent": "完成配置后，点击“创建”即可建立世界。之后仍可编辑该世界，调整大部分设置。",
+"CreateTitle": "创建世界",
+"CreateWorldContent": "点击右下角的“创建世界”按钮，即可打开配置窗口。",
+"CreateWorldTitle": "创建世界",
+"Description": "这段导览会带你创建第一个游戏世界。",
+"LaunchingContent": "配置完毕！点击“启动游戏”，即可进入你的世界开始游戏。",
+"LaunchingTitle": "启动世界",
+"Title": "创建世界",
+"WorldDescriptionContent": "描述等其他字段可以留空。详情请参阅<a href='https://foundryvtt.com/article/game-worlds/' target='_blank'>游戏世界</a>文档。",
+"WorldDescriptionTitle": "其他字段",
+"WorldIdContent": "世界 ID 是该世界的唯一标识。系统会创建同名文件夹来存放其数据。默认 ID 会根据标题自动生成，符合目录命名规则，也可以手动修改。",
+"WorldIdTitle": "世界 ID",
+"WorldSystemContent": "通过“系统”下拉列表，你可以选择这个世界使用的游戏系统。你可以选用本机已安装的任一系统。这次就选刚安装的那个。",
+"WorldSystemTitle": "世界使用的游戏系统",
+"WorldTitleContent": "世界标题就是世界的名称，用于在“游戏世界”选项卡中识别这个世界。",
+"WorldTitleTitle": "世界标题",
+"WorldsTabContent": "这里会列出你创建的所有世界。你还没有创建任何世界，接下来我们一起创建一个。",
+"WorldsTabTitle": "“游戏世界”选项卡"
 },
 "Cancel": "取消",
 "Character": "角色",
@@ -1334,6 +1386,10 @@
 "levels": {
 "hint": "选择适用包含的层级。未作选择则对全部层级应用包含。",
 "label": "层级"
+},
+"locked": {
+"hint": "禁止在画布上操作此对象，也禁止通过控制板编辑。",
+"label": "锁定"
 },
 "name": {
 "label": "名称"
@@ -1444,6 +1500,10 @@
 },
 "fontSize": {
 "label": "字体大小"
+},
+"hidden": {
+"hint": "除作者外，所有玩家都无法看到此绘图。",
+"label": "隐藏"
 },
 "interface": {
 "hint": "代表“对象”的一张图会呈现在主画布组中，并受光照和战争迷雾探索的影响。传达“信息”的一张图会呈现在界面组中，除非被隐藏，否则对所有玩家可见。",
@@ -1656,7 +1716,7 @@
 "subtract": "减",
 "upgrade": "升级"
 },
-"Unregistered": ""
+"Unregistered": "尚未注册“{type}”这一变更类型。"
 },
 "ChangeKey": "属性名",
 "ChangeMode": "改变方式",
@@ -1833,7 +1893,7 @@
 },
 "START": {
 "Combat": "轮 {round}，回合 {turn}",
-"Combatant": "{combatant}（先攻骰：{initiative）",
+"Combatant": "{combatant}（先攻值：{initiative}）",
 "Header": "效果开始",
 "NoInitiative": "未掷骰",
 "Time": "开始时间"
@@ -1908,7 +1968,7 @@
 "TimedOut": "在分离应用程序窗口时操作超时。你可能启用了弹出窗口阻止程序。"
 },
 "ElectronVersion": "你正使用旧版本的 Foundry Virtual Tabletop Electron 客户端。为获得最佳性能，我们建议重新下载所需版本的 Foundry Virtual Tabletop，并完全重装软件。",
-"InvalidAdminCredentials": "",
+"InvalidAdminCredentials": "服务器管理员的用户名或密码无效。如果忘记了已设置的凭据，请手动删除用户数据目录中的 <strong>Config/admin.txt</strong> 文件。",
 "InvalidAdminKey": "你输入的管理员密码有误。如果你忘记了配置的密码，则需要从用户数据所在位置手动删除 <strong>Config/admin.txt</strong> 文件。",
 "LoadPackages": "浏览现有软件包的请求未能与 Foundry 服务器连接。请确保你的应用程序允许出站连接。",
 "NoHardwareAcceleration": "你的浏览器没有启用硬件加速功能。这将严重影响 Foundry Virtual Tabletop 的性能并引起图形错误和异常。请确保在你的浏览器设置中启用该功能。",
@@ -1923,7 +1983,8 @@
 "RendererNotDetected": "无法识别你的 GPU 渲染器，可能产生预料外的性能问题。",
 "RequiresElectronReinstall": "Foundry Virtual Tabletop {version} 已正式发布，但由于其集成了全新的 Electron 版本，因此无法通过 Foundry Virtual Tabletop 应用程序内部完成安装。用户需访问 <a href=\"https://foundryvtt.com/me/licenses\" target=\"_blank\">foundryvtt.com</a> 网站重新下载并安装软件以完成更新。",
 "RequiresFullReinstall": "Foundry Virtual Tabletop {version} 已正式发布，但由于需要更新核心依赖项，因此无法通过 Foundry Virtual Tabletop 应用程序内部完成安装。用户需访问 <a href=\"https://foundryvtt.com/me/licenses\" target=\"_blank\">foundryvtt.com</a> 网站重新下载并安装软件以完成更新。",
-"RequiresGenerationReinstall": "Foundry Virtual Tabletop {version} 已正式发布，但由于此版本为新一代更新，无法通过 Foundry Virtual Tabletop 应用程序内部完成安装。用户需访问 <a href=\"https://foundryvtt.com/me/licenses\" target=\"_blank\">foundryvtt.com</a> 网站重新下载并安装软件以完成更新。"
+"RequiresGenerationReinstall": "Foundry Virtual Tabletop {version} 已正式发布，但由于此版本为新一代更新，无法通过 Foundry Virtual Tabletop 应用程序内部完成安装。用户需访问 <a href=\"https://foundryvtt.com/me/licenses\" target=\"_blank\">foundryvtt.com</a> 网站重新下载并安装软件以完成更新。",
+"TooManyAdminAttempts": "服务器管理员登录失败次数过多，请几分钟后再试。"
 },
 "EULA": {
 "Acknowledge": "同意协议",
@@ -2060,7 +2121,8 @@
 "PausedWarning": "游戏暂停时，你不能执行此操作。",
 "ReturnSetup": "返回设置",
 "ReturnSetupActiveUser": "此世界目前还有一个活跃中的用户，其将断开连接。你想继续吗？",
-"ReturnSetupActiveUsers": "此世界目前还有 {number} 个活跃中的用户，其将断开连接。你想继续吗？"
+"ReturnSetupActiveUsers": "此世界目前还有 {number} 个活跃中的用户，其将断开连接。你想继续吗？",
+"WorldShuttingDown": "游戏世界正在关闭，你将返回服务器首页。"
 },
 "GRID": {
 "STYLES": {
@@ -2090,6 +2152,7 @@
 "ClearConfirm": "要从你的快捷栏中清除全部已分配的宏吗？",
 "EMPTY": "空槽",
 "Empty": "空槽",
+"IsLocked": "快捷栏已锁定，无法执行此操作。",
 "LABEL": "动作栏",
 "LOCK": "锁定快捷栏",
 "Label": "动作栏",
@@ -2135,18 +2198,31 @@
 "INFO": {
 "SceneViewCanvasDisabled": "正查看场景 “{name}”。但是因为游戏画布被禁用，场景未显示。"
 },
+"INSTALLINGASYSTEM": {
+"BrowseContent": "点击此按钮，即可打开可用游戏系统的浏览列表。",
+"BrowseTitle": "“安装系统”按钮",
+"Description": "这段导览会带你安装第一个游戏系统。",
+"InstallContent": "找到喜欢的系统后，点击“安装”即可。你可以安装多个系统，随意试用。准备好创建第一个世界时，切换到“游戏世界”选项卡。",
+"InstallTitle": "安装所选系统",
+"SearchingContent": "Foundry 已有数百个可用游戏系统，并持续增加。如果你喜欢的桌上角色扮演游戏还没有对应系统，也能选择灵活的通用系统。先来看一下 Foundry Virtual Tabletop 独有的 Crucible 系统吧！",
+"SearchingTitle": "搜索游戏系统",
+"SystemsTabContent": "这里会列出已安装的所有游戏系统。你现在还没有安装任何系统，我们先来选一个。",
+"SystemsTabTitle": "“游戏系统”选项卡",
+"Title": "安装游戏系统"
+},
 "INVITATIONS": {
 "ClosedConnection": "你的连接似乎是关闭的",
 "Copied": "邀请链接已复制到剪贴板",
 "DiscoveryFailed": "我们的IP检测服务无法识别你的正确 IP 地址。你正在使用 IPv6，或者你当前没有互联网连接。",
 "Instructions": "分享以下链接给希望加入游戏的用户。本地邀请链接用于局域网用户，而互联网链接用于通过配置的端口进行互联网连接的用户。",
-"Internet": "互联网",
+"Internet": "互联网（IPv4）",
+"InternetV6": "互联网（IPv6）",
 "Local": "局域网",
 "OpenConnection": "你的连接似乎是打开的",
+"Recheck": "重新检查连通性",
 "Title": "邀请链接",
 "UnknownConnection": "我们无法确认你的连接状态"
 },
-"INVITATIONS.InternetV6": "",
 "ITEM": {
 "ViewArt": "查看物品插图"
 },
@@ -2156,10 +2232,12 @@
 "Invalid": "无效",
 "JOIN": {
 "AuthAdmin": "你已被认证为一个服务器管理员用户。",
+"AuthRequired": "你需要以服务器管理员身份验证。",
 "CurrentPlayers": "当前玩家",
 "ErrorBanned": "{user} 没有权限访问此世界！",
 "ErrorInvalidPassword": "为 {user} 输入的密码无效！",
 "ErrorMustSelectUser": "你必须选择一个用户才能登录。",
+"ErrorTooManyAttempts": "用户 {user} 登录失败次数过多，请几分钟后再试。",
 "ErrorUserDoesNotExist": "请求的用户 “{user}” 不存在！",
 "HeaderDetails": "游戏细节",
 "HeaderJoin": "加入游戏",
@@ -2529,6 +2607,15 @@
 },
 "Light": "明亮",
 "MACRO": {
+"APPROVAL": {
+"Approve": "批准宏",
+"Required": "宏“{name}”须经主持人（GM）批准后才能执行。",
+"Risk": "恶意脚本可能会修改或删除运行者能访问的任何数据。请只批准你已经审查并理解的代码。",
+"Unapproved": "此脚本宏须经主持人（GM）批准后，其他用户才能执行。",
+"UnknownAuthor": "未知用户",
+"Warning": "批准 {author} 编写的宏“<strong>{name}</strong>”后，任何拥有权限的用户（包括主持人）都可以在自己的客户端运行其代码，无需再次确认。"
+},
+"AuthoredBy": "作者",
 "CannotOverwrite": "无法覆盖此宏，因为热键栏已锁定。",
 "CollapseHotbar": "折叠宏快捷栏",
 "Delete": "删除宏",
@@ -2539,6 +2626,9 @@
 "Error": "你的宏的语法有错误。请看控制台（F12）了解详情。",
 "Execute": "执行宏",
 "FIELDS": {
+"approver": {
+"label": "批准人"
+},
 "command": {
 "label": "命令"
 }
@@ -2832,7 +2922,7 @@
 "ModuleEditHint": "你可以使用此表单更新模组的清单数据的属性。",
 "ModuleEditSuccess": "已修改模组 “{id}” 软件包清单数据。",
 "ModuleEditWarning": "你正在编辑可安装模组的软件包清单数据。更改这些数据可能会破坏模组的功能或进一步更新的能力。请谨慎操作。",
-"NewModuleTitle": "My New Module",
+"NewModuleTitle": "我的新模组",
 "PackageInstallTimedOut": "软件包安装超时",
 "RESULT": {
 "Error": "错误",
@@ -2858,28 +2948,28 @@
 "relationships": "关系"
 },
 "TAGS": {
-"adventures": "",
-"ai-content": "",
-"ai-tools": "",
-"analytics": "",
-"archived": "",
-"audio": "",
-"automation": "",
-"chat": "",
-"combat": "",
-"content": "",
-"dice": "",
-"importer": "",
-"integration": "",
-"journal": "",
-"overhaul": "",
-"paid-features": "",
-"patches": "",
-"sheets": "",
-"tools": "",
-"translation": "",
-"visuals": "",
-"zero-ai": ""
+"adventures": "冒险",
+"ai-content": "含 AI 内容",
+"ai-tools": "AI 工具",
+"analytics": "分析与追踪",
+"archived": "已归档",
+"audio": "音频改进",
+"automation": "自动化增强",
+"chat": "聊天记录与消息",
+"combat": "战斗增强",
+"content": "内容包",
+"dice": "骰子投掷",
+"importer": "内容导入工具",
+"integration": "外部集成",
+"journal": "日志与笔记",
+"overhaul": "全面改造或功能套件",
+"paid-features": "包含付费功能",
+"patches": "补丁或错误修复",
+"sheets": "角色与物品表单",
+"tools": "工具与控件",
+"translation": "翻译与本地化",
+"visuals": "视觉效果",
+"zero-ai": "完全不含 AI"
 },
 "TagCSS": "CSS",
 "TagCompendium": "合集",
@@ -2945,7 +3035,7 @@
 "JournalCreate": "创建日志",
 "JournalCreateHint": "允许用户组在日志侧边栏中创建新的日志条目。",
 "MacroScript": "调整脚本宏和执行脚本区域行为",
-"MacroScriptHint": "允许该用户组使用可访问 Foundry API 的 JavaScript 宏，并在场景区域中执行脚本行为。",
+"MacroScriptHint": "允许此角色的用户创建、更新和删除可访问 Foundry VTT API 的 JavaScript 宏，以及执行场景区域中的脚本行为。",
 "ManualRolls": "进行手动掷骰",
 "ManualRollsHint": "允许该用户组选择手动输入掷骰结果。",
 "MessageWhisper": "私信",
@@ -3217,9 +3307,17 @@
 "label": "包含顶部"
 }
 },
+"hidden": {
+"hint": "对玩家隐藏此区域，并停用区域行为。",
+"label": "隐藏"
+},
 "highlightMode": {
 "hint": "配置高亮显示选项：可选择突出显示区域的实际形状或其覆盖的网格空间。",
 "label": "高亮模式"
+},
+"locked": {
+"hint": "禁止在画布上操作此区域，也禁止通过控制板编辑。如果可见性设为仅显示未锁定区域，还会隐藏此区域。",
+"label": "锁定"
 },
 "restriction": {
 "enabled": {
@@ -3765,9 +3863,9 @@
 "EXPAND": "扩展导航栏",
 "LABEL": "场景导航栏",
 "SCENE": {
-"Active": "",
-"Hidden": "",
-"Viewing": ""
+"Active": "已激活",
+"Hidden": "已隐藏",
+"Viewing": "正在查看"
 }
 },
 "SERVER_SETTINGS": {
@@ -3782,8 +3880,8 @@
 "label": "管理员密码"
 },
 "adminUsername": {
-"hint": "",
-"label": ""
+"hint": "管理员用户名用于保护设置与配置页面。此项可留空，但建议设置。",
+"label": "管理员用户名"
 },
 "awsConfig": {
 "hint": "你可以提供一个用于集成 S3 的 AWS 配置文件。该路径可以是绝对路径，或者是用户数据目录中 Config 子文件夹的相对路径。",
@@ -3853,6 +3951,33 @@
 "FVTTConfig": "Foundry VTT 配置",
 "OtherSettings": "其他设置",
 "ServerConfig": "服务器配置"
+},
+"SSL": {
+"Content": {
+"Attempt": "Foundry Virtual Tabletop 会先尝试向第三方服务 Let's Encrypt 申请证书。浏览器会自动信任这类证书，因此这是为服务器启用 SSL 的首选方式。申请此类证书要求外部能通过 80 端口访问你的实例，某些环境可能无法满足此条件。",
+"DoNotShare": "请勿将 Config 文件夹内生成的私钥文件（以 <code>-key.pem</code> 结尾）分享给任何人。",
+"Fallback": "如果无法取得受信任的证书，将改用自签名证书。连接仍会加密，现代浏览器 API 也仍可用，但浏览器不会默认信任此类证书，会向你和玩家显示醒目的警告。在这种情况下可以忽略该警告。",
+"Terms": "向 Let's Encrypt 申请证书需要同意其<a href=\"https://letsencrypt.org/repository/\">订户协议</a>。要继续吗？"
+},
+"ERRORS": {
+"CertificateGenerationFailed": "证书生成失败，请查看服务器日志了解详情。",
+"CouldNotBind": "绑定 80 端口的请求被拒绝，无法响应证书颁发机构的验证请求。",
+"NoCandidates": "未找到可用于生成证书的候选地址。",
+"NoChallenge": "Let's Encrypt 未为所提供的地址提供 http-01 验证。",
+"PortUnreachable": "外部无法访问 80 端口。",
+"ProxySSL": "此实例位于处理 SSL 的反向代理之后，因此无需自行配置 SSL 证书。"
+},
+"RenewalFailed": "托管的 SSL 证书续期失败：{error}",
+"RenewalFailedInGame": "托管的 SSL 证书续期失败。这通常不会立即造成问题，但请在方便时返回设置页面，尝试生成新证书，或联系此 Foundry Virtual Tabletop 实例的管理员。",
+"SelfSigned": "无法从 Let's Encrypt 获取证书，已改为签发自签名证书：{error}",
+"Title": "自动生成证书",
+"Tooltip": "自动生成或更新 SSL 证书与密钥。",
+"Trusted": "已获取受信任的证书，之后会自动续期。重启服务器后生效。",
+"Unlock": {
+"Title": "停止自动续期",
+"Tooltip": "停止自动管理此证书。",
+"Warning": "Foundry Virtual Tabletop 当前会管理此证书，并在到期前自动续期。继续后将删除此证书并停止自动续期，你便可自行管理 SSL 证书。要继续吗？"
+}
 },
 "SSLCert": "SSL 证书",
 "Save": {
@@ -3972,6 +4097,10 @@
 "Reset": "重置"
 },
 "FIELDS": {
+"chatBackground": {
+"hint": "为聊天记录显示背景，避免聊天卡片直接叠在画布上。",
+"label": "聊天背景"
+},
 "chatNotifications": {
 "cards": "聊天卡片",
 "hint": "请选择新聊天消息通知的显示方式，以完整聊天卡片形式呈现，或仅在聊天标签上以小圆点形式提示。",
@@ -4028,24 +4157,16 @@
 "UniversalKeybindingsN": "通用快捷键（实验性）",
 "Update": "更新软件"
 },
-"SETTINGS.UI": {
-"FIELDS": {
-"chatBackground": {
-"hint": "",
-"label": ""
-}
-}
-},
 "SETUP": {
 "ACTIONS": {
 "Configure": "配置",
 "Logout": "登出",
-"ShutDownServer": "",
+"ShutDownServer": "关闭服务器",
 "Update": "更新",
 "Warnings": "警告"
 },
 "AdminAccess": "需要管理员权限",
-"AdminCredentialsForgot": "",
+"AdminCredentialsForgot": "如果忘记了管理员用户名或密码，服务器管理员可以<a href=\"https://foundryvtt.com/article/reset-admin-password/\" target=\"_blank\">按此说明重置</a>。",
 "AdminLogIn": "登入",
 "AdminLogout": "管理员登出",
 "AdminPasswordForgot": "如果你忘记了管理员密码，服务器管理员可以根据<a href='https://foundryvtt.com/article/reset-admin-password/' target='_blank'>这篇指南</a>进行重置。",
@@ -4053,9 +4174,9 @@
 "BACKUPS": {
 "BackingUp": "备份进行中",
 "Backup": "备份",
-"BackupBeforeRestore": "",
-"BackupBeforeRestoreHint": "",
-"BackupBeforeRestoreNote": "",
+"BackupBeforeRestore": "备份当前状态",
+"BackupBeforeRestoreHint": "先备份软件包的当前状态，以便在需要时撤销此次恢复。",
+"BackupBeforeRestoreNote": "恢复前的自动备份",
 "BulkActions": "批量操作",
 "CannotDeleteInSnapshot": "不能单独删除作为快照一部分的备份。",
 "CannotRestoreUnusable": "该备份无法恢复，因为这会导致软件包无法使用。",
@@ -4105,13 +4226,15 @@
 "NumPl": "{number} 个备份",
 "Restore": "恢复",
 "RestoreBackupComplete": "成功使用 {date} 的备份恢复了 {title}",
+"RestoreBackupConfirmCodeInvalid": "必须准确输入确认码，才能确认恢复备份。",
 "RestoreBackupFailure": "无法恢复 {title} 备份。详细信息请参见控制台（F12）。",
 "RestoreBackupTitle": "恢复 {title} 备份中",
 "RestoreBackupWarning": "恢复备份会擦除软件包当前的状态。此操作无法撤回。你想继续吗？",
-"RestoreBackupWarningNoBackups": "",
+"RestoreBackupWarningNoBackups": "恢复备份会清除软件包的当前状态。此操作无法撤销。要继续吗？",
 "RestoreLatest": "恢复到最新",
 "RestoreLatestBackup": "恢复最新的备份",
-"RestoreSnapshotComplete": "成功使用 {date} 的快照恢复了 {title}。",
+"RestoreSnapshotComplete": "已成功恢复 {date} 创建的快照。",
+"RestoreSnapshotConfirmCodeInvalid": "必须准确输入确认码，才能确认恢复快照。",
 "RestoreSnapshotFailure": "无法恢复快照。详细信息请参见控制台（F12）。",
 "RestoreSnapshotTitle": "恢复快照",
 "RestoreSnapshotUnchangedPackages": "<strong>1</strong> 个软件包是在快照创建后添加的，恢复快照后将保持不变。",
@@ -4183,7 +4306,7 @@
 "ForceUpdate": "强制更新？",
 "ForceUpdateHint": "选择强制更新选项将会覆盖你的当前软件，并将其重置为你选择的升级通道的最新版本。谨慎使用该选项。",
 "GettingStarted": "入门",
-"GoBack": "",
+"GoBack": "返回",
 "INSTALL_PACKAGE": {
 "ManifestIncompatible": {
 "Title": "兼容性警告",
@@ -4227,8 +4350,8 @@
 "NoWorldsMessage": "现在，你已经有了提供游戏规则的游戏系统，接下来你需要创建一个世界。无论是单次游戏，还是整个战役，游戏世界包含了所有用于游戏的角色、表格、日志和地图。",
 "NueWorldDescription": "<p>想要了解更多关于设定世界的信息，请浏览 <a href='https://foundryvtt.com/article/game-worlds/' target='_blank'>世界</a> 文档。</p>",
 "PROVIDER_FILTER": {
-"Label": "",
-"Placeholder": ""
+"Label": "提供方",
+"Placeholder": "搜索提供方"
 },
 "Package": "软件包",
 "PackageCategories": "软件包类别",
@@ -4248,6 +4371,8 @@
 "PackageDependenciesManualSingular": "手动安装依赖项",
 "PackageDependenciesSuccess": "已成功安装 {title} 和其需要的 {number} 个依赖项。",
 "PackageDependenciesTitle": "安装软件包依赖项",
+"PackageDependenciesUnavailable": "无法创建此世界，因为无法安装以下必需的依赖项：",
+"PackageDependencyUnlisted": "此软件包未在目录中列出。",
 "PackageFilter": "筛选软件包",
 "PackageHasDependenciesPlural": "{title} 有 {number} 个尚未安装的依赖项。",
 "PackageHasDependenciesSingular": "{title} 有一个尚未安装的依赖项。",
@@ -4259,8 +4384,8 @@
 "PackageName": "软件包名",
 "PackageNotOwned": "未拥有",
 "PackageOptionalDependencies": "软件包有如下可选的依赖，安装后可以增加软件包的功能：",
-"PackageOwnershipUnknown": "",
-"PackageOwnershipUnknownHint": "",
+"PackageOwnershipUnknown": "授权状态未知",
+"PackageOwnershipUnknownHint": "无法从 foundryvtt.com 获取你的软件包授权，因此无法确认你是否拥有此软件包。",
 "PackageProgressCleanup": "软件包清理",
 "PackageProgressComplete": "软件包安装完成",
 "PackageProgressDownload": "正在下载软件包",
@@ -4286,7 +4411,7 @@
 "PackageVisCompatible": "兼容",
 "PackageVisIncompatible": "不兼容",
 "PackageVisInst": "已安装",
-"PackageVisOwned": "",
+"PackageVisOwned": "已拥有的软件包",
 "PackageVisUnin": "未安装",
 "PackageVisUnverified": "未验证",
 "PackagesLoading": "正在加载可用软件包",
@@ -4308,23 +4433,23 @@
 "RequireUpdate": "需要更新",
 "RequiredPackageNote": "该软件包需要此依赖项以生效。",
 "SYSTEM_FILTER": {
-"Label": "",
+"Label": "系统",
 "MODES": {
-"installed": "",
-"none": "",
-"specific": ""
+"installed": "适用于已安装的系统",
+"none": "不限",
+"specific": "需要特定系统"
 },
-"RequiresN": "",
-"Systems": ""
+"RequiresN": "{count} 个系统",
+"Systems": "所需系统"
 },
 "SaveConfiguration": "保存配置",
 "SeeTutorial": "想要深入了解更多 Foundry Virtual Tabletop 的入门指南，你可以阅读我们的 <a href=\"https://fvtt-cn.gitee.io/\" target=\"_blank\" title=\"Knowledge Base\">FVTT-CN 中文社区站</a>中的<a href=\"https://fvtt-cn.gitee.io/tutorial/gm/\" target=\"_blank\" title=\"Gamemaster Tutorial\"> GM 指南</a>系列内容。",
 "SettingsHeader": "软件设置",
 "ShuttingDown": {
-"Confirm": "",
-"Message": "",
-"Title": "",
-"Unavailable": ""
+"Confirm": "确定要关闭服务器吗？",
+"Message": "服务器正在关闭。重启后才能重新访问。",
+"Title": "正在关闭服务器",
+"Unavailable": "服务器尚不可用。请确认服务器已经重启，或几秒后再试。"
 },
 "Software": "软件",
 "SwapToTheUpdatedManifest": "是否要切换至新的清单文件链接？（推荐）",
@@ -4376,7 +4501,7 @@
 "UpdatePerformIfAvailable": "进行更新（如果可用）",
 "UpdatePrototype": "原型",
 "UpdatePrototypeHint": "原型：用于预览尚未完成开发的实验性特性设计的发布版本。",
-"UpdateRequestRefusedError": "",
+"UpdateRequestRefusedError": "https://foundryvtt.com 拒绝了本次更新请求。此问题与许可证密钥无关，请稍后再试。",
 "UpdateStable": "稳定",
 "UpdateStableHint": "稳定：已经经过了严谨的测试，推荐在进行的游戏中使用的发布版本。",
 "UpdateSuccess": "更新成功",
@@ -4398,7 +4523,7 @@
 "WorldBlank": "空白世界",
 "WorldCancelConfirm": "若现在返回设置，你在此处所做的所有更改将会丢失。",
 "WorldContinue": "继续",
-"WorldCoreMigrationRequired": "<p>启动世界<strong> {world} </strong> 将会使其数据模型从旧的核心软件版本（<code> {oldversion} </code>）迁移到当前安装的<strong> {newversion} </strong>。</p>",
+"WorldCoreMigrationRequired": "<p>启动世界 <strong>{world}</strong> 会将其数据模型从旧版核心软件（<code>{oldVersion}</code>）迁移到当前安装的版本 <strong>{newVersion}</strong>。</p>",
 "WorldCreate": "创建世界",
 "WorldCreateCancel": "取消世界创建",
 "WorldCreateDependencyFail": "由于未安装所需的依赖项，无法创建世界。",
@@ -4430,7 +4555,7 @@
 "WorldMigrationInProcess": "你的世界数据正在迁移以与 {version} 兼容。这需要一些时间。请保持耐心，不要关闭软件。",
 "WorldMigrationRequiredTitle": "迁移世界数据",
 "WorldMigrationSystemUnavailable": "<p>无法确定游戏系统 <strong>{system}</strong> （<code>{systemVersion}</code>）现版本是否与软件版本兼容，迁移可能会失败。</p>",
-"WorldSystemMigrationRequired": "<p>此世界上次是使用较旧的系统版本（<code> {oldversion} </code>）启动，而当前安装的系统版本<strong> {newversion} </strong>更新，可能需要迁移系统。</p>",
+"WorldSystemMigrationRequired": "<p>此世界上次使用旧版游戏系统（<code>{oldVersion}</code>）启动。当前已安装较新的版本 <strong>{newVersion}</strong>，可能需要迁移游戏系统数据。</p>",
 "WorldUnavailable": "不可用",
 "Worlds": "游戏世界",
 "YouMustInstallASystem": "你必须在建立新的世界前安装一个系统"
@@ -4667,7 +4792,7 @@
 "COMPENDIUM": {
 "LABELS": {
 "Locked": "已锁定",
-"Ownership": "非默认所有权"
+"Ownership": "对玩家隐藏"
 }
 },
 "CharArt": "查看角色插图",
@@ -4703,21 +4828,28 @@
 "Visible": "可见"
 },
 "Categories": {
+"Gamemaster": "主持人所有",
 "NoAuthor": "无创建者",
-"NoLevel": "无层级"
+"NoLevel": "无层级",
+"Player": "玩家所有"
 },
 "Filter": {
 "ACTIONS": {
 "Clear": "清除"
 },
+"Any": "不限",
 "Bottom": "底部",
 "Level": "按层级筛选",
+"No": "否",
 "Title": "高级筛选",
 "Tooltip": "高级筛选。右键单击以清除。",
 "Top": "顶部",
-"Viewed": "仅限查看"
+"Viewed": "仅限查看",
+"Yes": "是"
 },
 "Meta": {
+"attachedToHiddenToken": "附着于隐藏的指示物",
+"attachedToToken": "附着于指示物",
 "empty": "空的",
 "hidden": "对玩家隐藏",
 "locked": "已锁定",
@@ -4893,6 +5025,9 @@
 },
 "Details": "详情",
 "FIELDS": {
+"description": {
+"label": "描述"
+},
 "documentUuid": {
 "label": "关联文档"
 },
@@ -4973,6 +5108,36 @@
 "foundry": "Foundry Virtual Tabletop",
 "scifi": "科幻风格"
 },
+"THESIDEBAR": {
+"ActionButtonsContent": "大多数选项卡顶部都有操作按钮，可以创建文档或新建文件夹来整理内容。",
+"ActionButtonsTitle": "操作按钮",
+"ActorDirectoryContent": "角色目录用于存放接下来跑团所需的玩家角色和 NPC。<p>可以把暂时用不到的角色收入合集，以缩短加载时间。</p>",
+"ActorDirectoryTitle": "角色目录",
+"CardStacksContent": "“卡牌”选项卡用于存放牌组、牌堆和手牌。<p>你可以创建一副标准的 52 张扑克牌，也可以完全自定义一副牌。</p>",
+"CardStacksTitle": "卡牌",
+"ChatLogContent": "聊天记录会保存公开消息、密语、操作和掷骰结果。<p>右键点击不同类型的聊天卡片，可以查看各自支持的操作。</p>",
+"ChatLogTitle": "聊天记录",
+"CombatTrackerContent": "战斗追踪器可记录战斗及其他回合制场景中的行动顺序。<p>你可以为所有人、仅为 NPC 或逐一掷先攻骰。玩家也可以为自己掷骰。</p>",
+"CombatTrackerTitle": "战斗追踪器",
+"CompendiumPacksContent": "“合集”选项卡可用来归档角色、物品等文档。许多游戏系统和内容包也会在这里提供可用资料。<p>玩家连接时，这些文档不会自动加载，因此适合存放不常用的内容。</p>",
+"CompendiumPacksTitle": "合集",
+"Description": "这段导览会逐一介绍侧栏中的选项卡。",
+"ItemDirectoryContent": "物品目录用于创建并存放你准备交给玩家或 NPC 的内容。<p>具体取决于游戏系统，这些内容可能包括物品、职业特性、法术等。</p>",
+"ItemDirectoryTitle": "物品目录",
+"JournalEntryContent": "“日志条目”选项卡可存放世界设定、NPC 资料、任务以及其他重要信息。<p>你也可以为每位玩家创建一条日志，供他们记笔记。</p>",
+"JournalEntryTitle": "日志条目",
+"PlaylistsContent": "“播放清单”选项卡可存放音乐、环境音和音效。<p>曲目可以随机播放、按顺序播放，也可以把清单设为用于手动触发各个音效的音效板。主持人与玩家可以各自调节音量。</p>",
+"PlaylistsTitle": "播放清单",
+"RollableTablesContent": "“随机表”选项卡可以存放你或玩家通过掷骰抽取的随机或半随机选项，例如战利品或随机遭遇。<p>表中可包含文本、场景、物品和角色。各个选项可设置不同权重，以调整被抽中的概率。</p>",
+"RollableTablesTitle": "随机表",
+"ScenesContent": "“场景”选项卡用于创建和管理场景，例如战斗地图、辅助叙事的图像和团队进入世界时的首页。",
+"ScenesTitle": "场景",
+"SettingsContent": "最后，“设置”选项卡可用来调整游戏设置、查阅文档等。",
+"SettingsTitle": "设置",
+"SidebarContent": "右侧的侧栏包含许多实用工具，也用来存放角色、物品、场景、日志条目等文档。<p>内容分布在多个可以切换的选项卡中。右键点击选项卡，即可将其弹出为独立的浮动窗口。</p>",
+"SidebarTitle": "侧栏选项卡",
+"Title": "侧栏导览"
+},
 "TILE": {
 "ACTIONS": {
 "CREATE": "创建图块",
@@ -5001,6 +5166,10 @@
 },
 "alpha": {
 "label": "图块不透明度"
+},
+"hidden": {
+"hint": "对玩家隐藏此图块。",
+"label": "隐藏"
 },
 "name": {
 "hint": "一个可选的名称，用于帮助识别此图块。",
@@ -5301,12 +5470,20 @@
 "height": {
 "label": "Y 轴尺寸"
 },
+"hidden": {
+"hint": "对玩家隐藏此指示物。",
+"label": "隐藏"
+},
 "level": {
 "label": "层级"
 },
 "lockRotation": {
 "hint": "禁止此指示物的旋转在画布中渲染显示。",
 "label": "锁定插图旋转"
+},
+"locked": {
+"hint": "禁止在画布上移动此指示物。",
+"label": "锁定"
 },
 "movementAction": {
 "hint": "当选择默认时，该指示物的移动动作将自动确定。",
@@ -5583,6 +5760,25 @@
 },
 "TOURS": {
 "AllTours": "全部导览",
+"BACKUPS": {
+"Description": "这段导览简要介绍 Foundry VTT 内置的备份功能。",
+"IndividualPackagesC": "右键点击任意软件包可打开菜单，在其中创建、恢复或管理该软件包的备份。<video src=\"toolclips/backups/create-backup.webm\" autoplay muted loop></video>",
+"IndividualPackagesT": "备份单个软件包",
+"ManageBackupsC": "点击右上角此按钮，即可打开管理界面，查看和管理已有的所有备份与快照。",
+"ManageBackupsT": "管理所有备份",
+"Title": "备份概览"
+},
+"COMPAT": {
+"Description": "这段导览简要介绍兼容性预览工具。",
+"FilterCategoryC": "在此列表中选择类别，即可查看该类别的软件包。",
+"FilterCategoryT": "按类别筛选",
+"FilterCompatibilityC": "使用此开关，可以只显示与下一版兼容的软件包，或只显示不兼容的软件包。",
+"FilterCompatibilityT": "按兼容性筛选",
+"OverviewC": "查看界面左下角，即可快速了解各软件包对下一版的总体兼容状况。",
+"OverviewT": "总体状态",
+"Purpose": "这段导览简要介绍兼容性预览工具。该工具会检查当前已安装的游戏世界、游戏系统和模组是否兼容下一版 Foundry Virtual Tabletop，并标明每个软件包是否存在兼容版本。兼容的可能是当前安装的版本，也可能是更新的版本。",
+"Title": "兼容性预览导览"
+},
 "Completed": "已完成",
 "InProgress": "进行中 - {current}/{total}",
 "NavLabel": "导览管理选项卡",
@@ -5658,8 +5854,27 @@
 "Template": "测量板",
 "Token": "指示物",
 "Type": "类型",
+"UIOVERVIEW": {
+"CanvasContent": "中间的大块区域是<span class='reference'>画布</span>。你可以在这里展示<span class='reference'>场景</span>，用于叙事跑团、探索和战斗。",
+"CanvasControlsContent": "<span class='reference'>画布工具</span>可用来操作<span class='reference'>指示物</span>、<span class='reference'>光源</span>、<span class='reference'>墙壁</span>和其他可放置于<span class='reference'>场景</span>中的元素。部分工具仅对主持人开放。",
+"CanvasControlsTitle": "画布工具",
+"CanvasTitle": "画布",
+"Description": "这段导览会介绍用户界面的主要部分。",
+"HotbarContent": "你可以把常用物品、能力和异能从角色卡拖到<span class='reference'>快捷栏</span>，以便快速使用，也可以在这里创建并运行自定义<span class='reference'>宏</span>。",
+"HotbarTitle": "快捷栏",
+"NavigationContent": "<span class='reference'>导航栏</span>显示当前<span class='reference'>场景</span>以及其他需要快速打开的场景。主持人可决定在这里显示哪些<span class='reference'>场景</span>。右键点击场景后，可将其<span class='reference action'>激活</span>为主场景，让所有<span class='reference'>用户</span>一同切换，或为网络较慢的<span class='reference'>用户</span><span class='reference action'>预加载</span>场景。",
+"NavigationTitle": "场景导航",
+"PlayersContent": "<span class='reference'>玩家列表</span>会显示当前已连接的<span class='reference'>用户</span>及其主要角色。主持人可右键点击<span class='reference'>用户</span>进行配置、踢出或封禁，也可将其带到当前选中的<span class='reference'>场景</span>。",
+"PlayersTitle": "玩家列表",
+"SidebarContent": "你可以在<span class='reference'>侧栏</span>找到各类内容，例如保存消息和掷骰结果的<span class='reference'>聊天记录</span>、供玩家角色和 NPC 使用的<span class='reference'>角色</span>、代表装备和能力的<span class='reference'>物品</span>，以及其他内容。",
+"SidebarTitle": "侧栏",
+"Title": "界面概览"
+},
 "URL": "URL",
 "USER": {
+"ACTIONS": {
+"releaseCharacter": "解除角色关联"
+},
 "FIELDS": {
 "avatar": {
 "hint": "玩家形象在使用内置音频/视频聊天时显示，也可以通过模组显示。",
@@ -5676,6 +5891,10 @@
 "name": {
 "hint": "玩家名称必须由 GM 配置，可以在用户管理界面中更改。",
 "label": "玩家名称"
+},
+"password": {
+"hint": "更改此用户的密码会注销该用户当前的所有会话。",
+"label": "玩家密码"
 },
 "pronouns": {
 "hint": "代词用于告知他人要如何以第三人称提及该玩家。",
@@ -5700,8 +5919,18 @@
 },
 "HEADERS": {
 "CHAR": "玩家角色",
-"INFO": "玩家信息"
+"INFO": "玩家信息",
+"PASS": "更改密码"
+},
+"PASSWORD": {
+"Current": "当前密码",
+"New": "新密码",
+"Wipe": {
+"hint": "清除当前密码，不设置新密码。",
+"label": "清除密码"
 }
+},
+"Submit": "保存玩家配置"
 }
 },
 "USERS": {
@@ -6005,6 +6234,16 @@
 }
 }
 }
+},
+"WELCOME": {
+"Description": "这段导览面向新用户，带你了解 Foundry VTT 的基本用法。",
+"HelpContent": "学习 Foundry Virtual Tabletop 的过程中，你可以查阅许多帮助资源。推荐先看看官方<a href='https://foundryvtt.com/kb/' target='_blank'>知识库</a>和<a href='https://foundryvtt.wiki/' target='_blank'>社区维基</a>。你也可以加入我们的官方 <a href='https://discord.gg/FoundryVTT' target='_blank'>Discord 服务器</a>，社区成员很乐意帮助你上手！",
+"HelpTitle": "帮助资源",
+"Title": "欢迎使用 Foundry Virtual Tabletop",
+"ToursContent": "如果你是新用户，建议花十分钟看看现有导览，熟悉软件的基本操作。点击侧栏“设置”选项卡中的“导览管理”按钮，即可查看进度或重看已完成的导览。",
+"ToursTitle": "入门第一步",
+"WelcomeContent": "希望这套软件能为你和你的团队带来出色的跑团体验。Foundry Virtual Tabletop 的功能很多，你可以借助教程、指南和其他资源逐步上手。\n这段导览会介绍软件的基本功能。你可以使用窗口底部的按钮前往下一步或返回上一步。",
+"WelcomeTitle": "欢迎使用 Foundry Virtual Tabletop"
 },
 "WORLD": {
 "FIELDS": {
