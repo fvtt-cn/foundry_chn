@@ -67,4 +67,5 @@ jobs:
         run: npx @ghost-fvtt/foundry-publish
         env:
           FVTT_MANIFEST_PATH: 'module.json'
+          FVTT_MANIFEST_URL: https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}/module.json
           FVTT_TOKEN: ${{ secrets.FVTT_TOKEN }}
