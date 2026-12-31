@@ -715,8 +715,8 @@
 "InvalidCommand": "{command} 不是正确的聊天指令。",
 "JumpToBottom": "跳到底部",
 "MODES": {
-"blind": "GM 不可见",
-"gm": "仅限游戏管理员",
+"blind": "盲骰（仅 GM 可见）",
+"gm": "暗骰（自己与 GM 可见）",
 "ic": "对角色公开",
 "public": "对玩家公开",
 "self": "仅自己"
